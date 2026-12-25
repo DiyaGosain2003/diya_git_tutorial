@@ -1,3 +1,4 @@
 Hi this is my first file.
 
-I am the master branch let me contribute to the development
+I am the master branch let me contribute to the development to fix bugs and show how different
+merge works
