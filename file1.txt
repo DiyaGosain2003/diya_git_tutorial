@@ -1,4 +1,11 @@
 Hi this is my first file.
 
+I am the master branch let me contribute to the development
+
+
+
+
+
+I am fixing bugs and i am from bugfiz2
 I am the master branch let me contribute to the development to fix bugs and show how different
 merge works
